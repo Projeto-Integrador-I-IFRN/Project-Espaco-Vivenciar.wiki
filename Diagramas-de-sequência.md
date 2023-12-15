@@ -13,6 +13,8 @@
 
 ### **Solicitar agendamento de consulta**
 ***
+![solicitar aggendamento](https://github.com/Projeto-Integrador-I-IFRN/Project-Espaco-Vivenciar/assets/106780242/5c69d841-536a-422d-bd37-f2162df7f339)
+
 
 ### **Atendente Cadastrar paciente**
 ***
@@ -28,6 +30,7 @@
 
 ### **Atendente avaliar solicitação**
 ***
-![Atendente avaliar solicitacao](https://github.com/Projeto-Integrador-I-IFRN/Project-Espaco-Vivenciar/assets/106780242/bc6afbb7-fa10-4441-bb25-9fb30d7bef0b)
+![Atendente avaliar solicitacao](https://github.com/Projeto-Integrador-I-IFRN/Project-Espaco-Vivenciar/assets/106780242/ef5117ed-806e-4591-a0d7-6a48c050781b)
+
 
 
