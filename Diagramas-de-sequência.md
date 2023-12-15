@@ -1,4 +1,3 @@
-### Diagramas de sequência
 
 ### **Manter agendas**
 ***
