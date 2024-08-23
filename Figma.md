@@ -1,5 +1,6 @@
 ### Protótipo
-![image](https://github.com/Projeto-Integrador-I-IFRN/Project-Espaco-Vivenciar/assets/106780242/99df61c6-9ba2-4ae3-953f-4ba56b8bce34)
+![image](https://github.com/user-attachments/assets/7331310b-4141-443e-8e75-0da8493f62b0)
+
 
 
 ### Link - Figma
